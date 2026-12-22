@@ -38,7 +38,7 @@ const vehicles = [
   },
 ]
 
-console.log(vehicles[1].brand);
+console.log(vehicles[1].brand, vehicles[1].model);
 
 /*
   3. Imagina que estás en un supermercado haciendo la compra y tienes que comprar lo que está 
